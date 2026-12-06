@@ -64,8 +64,19 @@ On Rocky Linux, `sudo dnf install -y maven git` installs Maven and Git if missin
 ## Lesson 1 — Java and syntax
 
 **What we're building:** our first coffee-shop message. **Why:** humans write Java; the Java compiler produces JVM bytecode, and the Java runtime executes it.
+Unlike Python, to run Java you should have java, javac and sdk to get started.
 
-Create `HelloCoffee.java`:
+Create a new Project Directory in Linux:
+```bash
+cd /root
+mkdir -p java-training
+cd java-training
+```
+
+Create 
+```bash
+nano HelloCoffee.java
+```
 
 ```java
 public class HelloCoffee {
